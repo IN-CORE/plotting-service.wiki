@@ -1,2 +1,2 @@
-[IN‐CORE Developer Setup](https://github.com/IN-CORE/plotting-service/wiki/IN%E2%80%90CORE-Developer-Setup)
-[plotting‐service: Release Notes for Maintainers](https://github.com/IN-CORE/plotting-service/wiki/plotting%E2%80%90service:-Release-Notes-for-Maintainers)
+* [IN‐CORE Developer Setup](https://github.com/IN-CORE/plotting-service/wiki/IN%E2%80%90CORE-Developer-Setup)
+* [plotting‐service: Release Notes for Maintainers](https://github.com/IN-CORE/plotting-service/wiki/plotting%E2%80%90service:-Release-Notes-for-Maintainers)
